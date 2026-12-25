@@ -1,0 +1,11 @@
+newmtl _defaultMat
+Kd 0.86 0.90 0.95
+
+newmtl metal
+Kd 0.55 0.58 0.64
+
+newmtl glass
+Kd 0.20 0.60 0.90
+
+newmtl pipe
+Kd 0.25 0.26 0.30

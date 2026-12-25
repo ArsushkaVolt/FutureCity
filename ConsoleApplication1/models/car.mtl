@@ -1,0 +1,24 @@
+newmtl Material
+Kd 1.0 1.0 1.0
+map_Kd palette.tga
+
+newmtl Material.001
+Kd 1.0 1.0 1.0
+map_Kd palette.tga
+
+newmtl Material.002
+Kd 1.0 1.0 1.0
+map_Kd palette.tga
+
+newmtl Material.003
+Kd 1.0 1.0 1.0
+map_Kd palette.tga
+
+newmtl Material.004
+Kd 1.0 1.0 1.0
+map_Kd palette.tga
+
+newmtl Material.005
+Kd 1.0 1.0 1.0
+map_Kd palette.tga
+
